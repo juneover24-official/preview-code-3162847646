@@ -1,7 +1,7 @@
 {
   "qq_number": "3162847646",
   "group_number": "1130768335",
-  "updated_at": "2026-12-18T03:05:47+00:00",
+  "updated_at": "2026-12-18T03:09:09+00:00",
   "skins": [
     {
       "name": "熊の猪猪日常贴贴",
@@ -23,6 +23,13 @@
       "thumb": "熊绵の美乐蒂茶会贴贴.bdi_py_26_light_thumb.png",
       "full": "熊绵の美乐蒂茶会贴贴.bdi_py_26_light_thumb.png",
       "file_id": "6611f4ac8c6cded9124020202020d3e8"
+    },
+    {
+      "name": "熊の美乐蒂茶会贴贴",
+      "file": "熊绵の美乐蒂茶会贴贴.bds",
+      "thumb": "熊绵の美乐蒂茶会贴贴.bds_py_26_light_thumb.png",
+      "full": "熊绵の美乐蒂茶会贴贴.bds_py_26_light_thumb.png",
+      "file_id": "07cef6d2b62559990c3a715d78c27547"
     }
   ]
 }
